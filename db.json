@@ -157,9 +157,9 @@
       "id": "ord-018",
       "customerName": "André Martins",
       "address": "Rua Peixoto Gomide, 800 — Jardim Paulista",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 72.8,
-      "estimatedMinutes": 35,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T10:40:00.000Z"
     },
     {
