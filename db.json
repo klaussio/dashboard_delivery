@@ -148,9 +148,9 @@
       "id": "ord-017",
       "customerName": "Bianca Lopes",
       "address": "Rua Haddock Lobo, 600 — Cerqueira César",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 38.2,
-      "estimatedMinutes": 39,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T10:35:00.000Z"
     },
     {
@@ -202,9 +202,9 @@
       "id": "ord-023",
       "customerName": "Larissa Figueiredo",
       "address": "Rua da Consolação, 2500 — Consolação",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 88.75,
-      "estimatedMinutes": 28,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:00:00.000Z"
     },
     {
@@ -229,9 +229,9 @@
       "id": "ord-026",
       "customerName": "Gustavo Reis",
       "address": "Rua Oscar Freire, 200 — Jardins",
-      "status": "preparing",
+      "status": "in_transit",
       "amount": 34.2,
-      "estimatedMinutes": 31,
+      "estimatedMinutes": 26,
       "createdAt": "2026-04-04T11:10:00.000Z"
     },
     {
