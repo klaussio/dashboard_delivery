@@ -62,7 +62,7 @@ watch(
   flex: 1;
   padding: var(--space-lg) var(--space-xl);
   max-width: 1440px;
-  width: 100%;
+  width: 100%; fef
   margin: 0 auto;
 }
 

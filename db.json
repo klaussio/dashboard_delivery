@@ -22,9 +22,9 @@
       "id": "ord-003",
       "customerName": "Fernanda Lima",
       "address": "Rua Oscar Freire, 45 — Jardins",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 31.2,
-      "estimatedMinutes": 22,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T09:01:00.000Z"
     },
     {
@@ -49,9 +49,9 @@
       "id": "ord-006",
       "customerName": "Pedro Henrique",
       "address": "Av. Rebouças, 3000 — Pinheiros",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 22,
-      "estimatedMinutes": 30,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T09:25:00.000Z"
     },
     {
@@ -112,9 +112,9 @@
       "id": "ord-013",
       "customerName": "Patrícia Melo",
       "address": "Rua Estados Unidos, 1200 — Jardim América",
-      "status": "pending",
+      "status": "in_transit",
       "amount": 95,
-      "estimatedMinutes": 48,
+      "estimatedMinutes": 44,
       "createdAt": "2026-04-04T10:15:00.000Z"
     },
     {
@@ -184,9 +184,9 @@
       "id": "ord-021",
       "customerName": "Isabela Duarte",
       "address": "Rua Pamplona, 900 — Jardim Paulista",
-      "status": "preparing",
+      "status": "delivered",
       "amount": 49.5,
-      "estimatedMinutes": 39,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T10:50:00.000Z"
     },
     {
@@ -229,9 +229,9 @@
       "id": "ord-026",
       "customerName": "Gustavo Reis",
       "address": "Rua Oscar Freire, 200 — Jardins",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 34.2,
-      "estimatedMinutes": 26,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:10:00.000Z"
     },
     {
@@ -256,9 +256,9 @@
       "id": "ord-029",
       "customerName": "Priscila Nascimento",
       "address": "Rua dos Pinheiros, 1200 — Pinheiros",
-      "status": "pending",
+      "status": "in_transit",
       "amount": 18.5,
-      "estimatedMinutes": 52,
+      "estimatedMinutes": 49,
       "createdAt": "2026-04-04T11:20:00.000Z"
     },
     {
@@ -274,9 +274,9 @@
       "id": "ord-031",
       "customerName": "Daniela Castro",
       "address": "Rua Joaquim Floriano, 400 — Itaim",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 45.6,
-      "estimatedMinutes": 24,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:30:00.000Z"
     },
     {
@@ -301,9 +301,9 @@
       "id": "ord-034",
       "customerName": "Rodrigo Pacheco",
       "address": "Alameda Santos, 1500 — Cerqueira César",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 39.99,
-      "estimatedMinutes": 31,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:40:00.000Z"
     },
     {
@@ -328,18 +328,18 @@
       "id": "ord-037",
       "customerName": "Michele Gomes",
       "address": "Av. Rebouças, 1500 — Pinheiros",
-      "status": "preparing",
+      "status": "delivered",
       "amount": 57.8,
-      "estimatedMinutes": 46,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:50:00.000Z"
     },
     {
       "id": "ord-038",
       "customerName": "Leandro Paiva",
       "address": "Rua Teodoro Sampaio, 1200 — Pinheiros",
-      "status": "preparing",
+      "status": "delivered",
       "amount": 92.1,
-      "estimatedMinutes": 35,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:55:00.000Z"
     },
     {
