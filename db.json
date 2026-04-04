@@ -292,9 +292,9 @@
       "id": "ord-033",
       "customerName": "Aline Correia",
       "address": "Rua Estados Unidos, 2000 — Jardim América",
-      "status": "in_transit",
+      "status": "delivered",
       "amount": 71.25,
-      "estimatedMinutes": 40,
+      "estimatedMinutes": 0,
       "createdAt": "2026-04-04T11:35:00.000Z"
     },
     {
