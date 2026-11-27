@@ -2,9 +2,22 @@
 
 Painel administrativo para gestão de pedidos de delivery em tempo quase real, com métricas, gráficos, filtros, lista com scroll infinito e API REST simulada (latência + mutações automáticas no servidor).
 
+<p align="center">
+  <img src="screenshots/capa.jpg" alt="Delivery Ops: painel com totais por status, pedidos por dia e faturamento por dia" width="900">
+</p>
+
 ## Objetivo
 
 Demonstrar um produto **SaaS** com foco em **performance**, **UX** e **organização de código**: componentização, camadas (páginas, componentes, serviços, estado), tema claro/escuro, persistência local e atualização periódica dos dados — semelhante ao que equipes de mobilidade e logística usam em operações.
+
+## Telas
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/capa.jpg" alt="Visão geral do painel de delivery"><br><sub>Visão geral: totais por status, pedidos por dia e faturamento por dia</sub></td>
+    <td width="50%"><img src="screenshots/pedidos.jpg" alt="Lista de pedidos com busca e filtro de status"><br><sub>Pedidos ao vivo: busca por cliente, filtro de status e scroll infinito</sub></td>
+  </tr>
+</table>
 
 ## Tecnologias
 
